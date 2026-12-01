@@ -1,0 +1,16 @@
+name: mono-python
+id: ari:cloud:compass:29cd7a8b-9488-4358-9dd7-8cca05129392:component/3b94f211-4b85-4566-964f-bfc114313b80/0e40a7d7-c840-4d89-b83d-1f028290f1c5
+description: null
+configVersion: 1
+typeId: SERVICE
+fields:
+  tier: 4
+links:
+  - name: null
+    type: REPOSITORY
+    url: https://github.com/withmono/mono-python
+relationships:
+  DEPENDS_ON: []
+labels:
+  - source:github
+customFields: null
