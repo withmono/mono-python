@@ -1,0 +1,63 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mono-python"
+dynamic = ["version"]
+description = "Official Python SDK for the Mono API"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "LicenseRef-Proprietary"
+license-files = ["LICENSE"]
+authors = [{ name = "Salim Kobi" }]
+keywords = ["mono", "withmono", "open banking", "fintech", "payments", "sdk"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Typing :: Typed",
+]
+dependencies = ["httpx>=0.25,<1", "anyio>=3,<5"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "ruff>=0.4", "mypy>=1.8", "build>=1"]
+
+[project.urls]
+Homepage = "https://github.com/withmono/mono-python"
+Repository = "https://github.com/withmono/mono-python"
+Documentation = "https://docs.mono.co"
+
+[tool.setuptools.dynamic]
+version = { attr = "mono._version.__version__" }
+
+[tool.setuptools.packages.find]
+include = ["mono*"]
+
+[tool.setuptools.package-data]
+mono = ["py.typed"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"
+extend-exclude = [".venv", "build", "dist"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+# Keep typing.Optional/Union: annotations must stay evaluable at runtime on Python 3.9.
+ignore = ["UP007", "UP045"]
+
+[tool.mypy]
+python_version = "3.9"
+strict = true
+files = ["mono"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
