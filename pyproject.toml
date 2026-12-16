@@ -8,9 +8,9 @@ dynamic = ["version"]
 description = "Official Python SDK for the Mono API"
 readme = "README.md"
 requires-python = ">=3.9"
-license = "LicenseRef-Proprietary"
+license = "MIT"
 license-files = ["LICENSE"]
-authors = [{ name = "Salim Kobi" }]
+authors = [{ name = "Mono" }]
 keywords = ["mono", "withmono", "open banking", "fintech", "payments", "sdk"]
 classifiers = [
     "Development Status :: 4 - Beta",
