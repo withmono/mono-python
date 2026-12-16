@@ -475,4 +475,4 @@ The tests use `httpx.MockTransport`, so they need no network and no credentials.
 
 ## Licence
 
-Copyright (c) 2026 Mono. All rights reserved. See `LICENSE`.
+Released under the MIT License. See `LICENSE`.
