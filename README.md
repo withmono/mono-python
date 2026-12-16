@@ -1,6 +1,6 @@
 # mono-python
 
-A Python client for the [Mono API](https://docs.mono.co). Use it to link bank accounts, take payments, set up direct debit and look up customer identity. It comes in two forms: `Mono` for normal code and `AsyncMono` for `asyncio`. Both are built on [httpx](https://www.python-httpx.org/).
+The official Python SDK for the [Mono API](https://docs.mono.co), maintained by Mono. Use it to link bank accounts, take payments, set up direct debit and look up customer identity. It comes in two forms: `Mono` for normal code and `AsyncMono` for `asyncio`. Both are built on [httpx](https://www.python-httpx.org/).
 
 - Install it as `mono-python`, import it as `mono`.
 - Needs Python 3.9 or later. The only dependencies are `httpx` and `anyio`.
@@ -334,11 +334,11 @@ def handle(body: bytes, headers: dict) -> int:
 
 To check the header without parsing the body, call `webhook.verify(headers)`. It returns `True` or `False`.
 
-A complete handler is in [examples/webhook_handler.py](examples/webhook_handler.py).
+A complete handler is in [examples/webhook_handler.py](https://github.com/withmono/mono-python/blob/main/examples/webhook_handler.py).
 
 ## Examples
 
-These use placeholder keys, IDs and codes. Amounts are in kobo. More runnable scripts are in the [examples](examples) folder.
+These use placeholder keys, IDs and codes. Amounts are in kobo. More runnable scripts are in the [examples](https://github.com/withmono/mono-python/tree/main/examples) folder.
 
 ### Link an account and read its details
 
@@ -471,8 +471,8 @@ mypy mono
 pytest -q
 ```
 
-The tests use `httpx.MockTransport`, so they need no network and no credentials. Read [CONTRIBUTING.md](CONTRIBUTING.md) before you add an endpoint.
+The tests use `httpx.MockTransport`, so they need no network and no credentials. Read [CONTRIBUTING.md](https://github.com/withmono/mono-python/blob/main/CONTRIBUTING.md) before you add an endpoint.
 
 ## Licence
 
-Released under the MIT License. See `LICENSE`.
+Released under the MIT License. See [LICENSE](https://github.com/withmono/mono-python/blob/main/LICENSE).
