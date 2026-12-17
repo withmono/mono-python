@@ -25,7 +25,9 @@ class Enrichment(Resource[R]):
     ``status="processing"`` with ``data.jobId``, and a webhook announces the result
     (``mono.events.transaction_categorisation``, ``mono.events.transaction_metadata`` or
     ``mono.events.statement_insights``), so the app must have a webhook configured. Use
-    :meth:`job_tracker` for the job state and the ``*_records`` methods for the results.
+    :meth:`job_tracker` for the job state. Read the results of the uploads and of statement
+    insights with :meth:`enrichment_records`; for the per-account jobs, fetch the account's
+    transactions again.
     """
 
     def transaction_categorisation(
