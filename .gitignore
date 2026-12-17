@@ -1,0 +1,44 @@
+# Byte-code
+__pycache__/
+*.py[cod]
+
+# Build outputs
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+
+# Tool caches
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+
+# Environment files
+.env
+.env.*
+
+# Editor and OS files
+.DS_Store
+*.swp
+.python-version
+.idea/
+.vscode/
+
+# Local-only files
+CLAUDE.md
+.claude/
+docs/api-assumptions.md
+docs/sdk-audit.md
+docs/staging.md
+docs/staging-dotnet.md
+
+# Logs
+*.log
